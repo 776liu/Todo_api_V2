@@ -1,0 +1,210 @@
+2026-04-13 14:48:39,750 - todo_api - INFO - ----->启动服务
+2026-04-13 14:48:39,750 - todo_api - INFO - ----->启动服务
+2026-04-13 14:48:42,460 - todo_api - INFO - ->ID:668f6a10-85cf-482e-9b13-f98c23f770ee - GET /
+2026-04-13 14:48:42,460 - todo_api - INFO - ->ID:668f6a10-85cf-482e-9b13-f98c23f770ee - GET /
+2026-04-13 14:48:42,461 - todo_api - INFO - <-ID:668f6a10-85cf-482e-9b13-f98c23f770ee - GET / - Status:404 - Time:0.58ms
+2026-04-13 14:48:42,461 - todo_api - INFO - <-ID:668f6a10-85cf-482e-9b13-f98c23f770ee - GET / - Status:404 - Time:0.58ms
+2026-04-13 14:48:42,630 - todo_api - INFO - ->ID:27ff5c17-cb91-4a27-87ee-10c9ab494723 - GET /favicon.ico
+2026-04-13 14:48:42,630 - todo_api - INFO - ->ID:27ff5c17-cb91-4a27-87ee-10c9ab494723 - GET /favicon.ico
+2026-04-13 14:48:42,630 - todo_api - INFO - <-ID:27ff5c17-cb91-4a27-87ee-10c9ab494723 - GET /favicon.ico - Status:404 - Time:0.50ms
+2026-04-13 14:48:42,630 - todo_api - INFO - <-ID:27ff5c17-cb91-4a27-87ee-10c9ab494723 - GET /favicon.ico - Status:404 - Time:0.50ms
+2026-04-13 14:48:48,726 - todo_api - INFO - ->ID:be5d9f77-0f41-4c50-8456-704720297db3 - GET /
+2026-04-13 14:48:48,726 - todo_api - INFO - ->ID:be5d9f77-0f41-4c50-8456-704720297db3 - GET /
+2026-04-13 14:48:48,727 - todo_api - INFO - <-ID:be5d9f77-0f41-4c50-8456-704720297db3 - GET / - Status:404 - Time:0.48ms
+2026-04-13 14:48:48,727 - todo_api - INFO - <-ID:be5d9f77-0f41-4c50-8456-704720297db3 - GET / - Status:404 - Time:0.48ms
+2026-04-13 14:50:22,073 - todo_api - INFO - ->ID:6b65440b-bd47-4233-aca2-49083da6b8d4 - GET /
+2026-04-13 14:50:22,073 - todo_api - INFO - ->ID:6b65440b-bd47-4233-aca2-49083da6b8d4 - GET /
+2026-04-13 14:50:22,074 - todo_api - INFO - <-ID:6b65440b-bd47-4233-aca2-49083da6b8d4 - GET / - Status:404 - Time:0.35ms
+2026-04-13 14:50:22,074 - todo_api - INFO - <-ID:6b65440b-bd47-4233-aca2-49083da6b8d4 - GET / - Status:404 - Time:0.35ms
+2026-04-13 14:50:22,248 - todo_api - INFO - ->ID:eb1011d0-17b0-4496-8340-e68535ad35f3 - GET /favicon.ico
+2026-04-13 14:50:22,248 - todo_api - INFO - ->ID:eb1011d0-17b0-4496-8340-e68535ad35f3 - GET /favicon.ico
+2026-04-13 14:50:22,248 - todo_api - INFO - <-ID:eb1011d0-17b0-4496-8340-e68535ad35f3 - GET /favicon.ico - Status:404 - Time:0.31ms
+2026-04-13 14:50:22,248 - todo_api - INFO - <-ID:eb1011d0-17b0-4496-8340-e68535ad35f3 - GET /favicon.ico - Status:404 - Time:0.31ms
+2026-04-13 14:50:29,790 - todo_api - INFO - ->ID:7e423f19-232a-4acb-a7c6-c057d9e2b2ac - GET /doc
+2026-04-13 14:50:29,790 - todo_api - INFO - ->ID:7e423f19-232a-4acb-a7c6-c057d9e2b2ac - GET /doc
+2026-04-13 14:50:29,791 - todo_api - INFO - <-ID:7e423f19-232a-4acb-a7c6-c057d9e2b2ac - GET /doc - Status:404 - Time:0.37ms
+2026-04-13 14:50:29,791 - todo_api - INFO - <-ID:7e423f19-232a-4acb-a7c6-c057d9e2b2ac - GET /doc - Status:404 - Time:0.37ms
+2026-04-13 14:50:38,121 - todo_api - INFO - ->ID:b588d5ed-8a55-4c8f-82c1-35e073e8cf6c - GET /docs
+2026-04-13 14:50:38,121 - todo_api - INFO - ->ID:b588d5ed-8a55-4c8f-82c1-35e073e8cf6c - GET /docs
+2026-04-13 14:50:38,121 - todo_api - INFO - <-ID:b588d5ed-8a55-4c8f-82c1-35e073e8cf6c - GET /docs - Status:200 - Time:0.35ms
+2026-04-13 14:50:38,121 - todo_api - INFO - <-ID:b588d5ed-8a55-4c8f-82c1-35e073e8cf6c - GET /docs - Status:200 - Time:0.35ms
+2026-04-13 14:50:38,298 - todo_api - INFO - ->ID:fdb72b5c-06d0-4022-84ff-9a4809d30663 - GET /openapi.json
+2026-04-13 14:50:38,298 - todo_api - INFO - ->ID:fdb72b5c-06d0-4022-84ff-9a4809d30663 - GET /openapi.json
+2026-04-13 14:50:38,305 - todo_api - INFO - <-ID:fdb72b5c-06d0-4022-84ff-9a4809d30663 - GET /openapi.json - Status:200 - Time:6.94ms
+2026-04-13 14:50:38,305 - todo_api - INFO - <-ID:fdb72b5c-06d0-4022-84ff-9a4809d30663 - GET /openapi.json - Status:200 - Time:6.94ms
+2026-04-13 14:50:54,062 - todo_api - INFO - ->ID:6c5c2b9f-e8e4-49d8-98a7-5b38c41a1a8b - GET /todos/
+2026-04-13 14:50:54,062 - todo_api - INFO - ->ID:6c5c2b9f-e8e4-49d8-98a7-5b38c41a1a8b - GET /todos/
+2026-04-13 14:50:54,063 - todo_api - INFO - <-ID:6c5c2b9f-e8e4-49d8-98a7-5b38c41a1a8b - GET /todos/ - Status:200 - Time:1.28ms
+2026-04-13 14:50:54,063 - todo_api - INFO - <-ID:6c5c2b9f-e8e4-49d8-98a7-5b38c41a1a8b - GET /todos/ - Status:200 - Time:1.28ms
+2026-04-13 14:53:34,265 - todo_api - INFO - ->ID:c56c13c1-e81c-4f5e-84c6-f12afe93adeb - GET /todos/
+2026-04-13 14:53:34,265 - todo_api - INFO - ->ID:c56c13c1-e81c-4f5e-84c6-f12afe93adeb - GET /todos/
+2026-04-13 14:53:34,265 - todo_api - INFO - <-ID:c56c13c1-e81c-4f5e-84c6-f12afe93adeb - GET /todos/ - Status:200 - Time:0.41ms
+2026-04-13 14:53:34,265 - todo_api - INFO - <-ID:c56c13c1-e81c-4f5e-84c6-f12afe93adeb - GET /todos/ - Status:200 - Time:0.41ms
+2026-04-13 14:54:00,475 - todo_api - INFO - ->ID:3e5b50e7-4a34-4d1f-811d-d6b0aabdf09a - GET /todos/
+2026-04-13 14:54:00,475 - todo_api - INFO - ->ID:3e5b50e7-4a34-4d1f-811d-d6b0aabdf09a - GET /todos/
+2026-04-13 14:54:00,476 - todo_api - INFO - <-ID:3e5b50e7-4a34-4d1f-811d-d6b0aabdf09a - GET /todos/ - Status:200 - Time:0.33ms
+2026-04-13 14:54:00,476 - todo_api - INFO - <-ID:3e5b50e7-4a34-4d1f-811d-d6b0aabdf09a - GET /todos/ - Status:200 - Time:0.33ms
+2026-04-13 14:54:24,048 - todo_api - INFO - ->ID:c527bfb9-e491-4cf3-969f-90f20eec7150 - POST /todos/
+2026-04-13 14:54:24,048 - todo_api - INFO - ->ID:c527bfb9-e491-4cf3-969f-90f20eec7150 - POST /todos/
+2026-04-13 14:54:24,050 - todo_api - INFO - <-ID:c527bfb9-e491-4cf3-969f-90f20eec7150 - POST /todos/ - Status:201 - Time:2.88ms
+2026-04-13 14:54:24,050 - todo_api - INFO - <-ID:c527bfb9-e491-4cf3-969f-90f20eec7150 - POST /todos/ - Status:201 - Time:2.88ms
+2026-04-13 14:55:37,154 - todo_api - INFO - ----->关闭服务
+2026-04-13 14:55:37,154 - todo_api - INFO - ----->关闭服务
+2026-04-13 15:00:57,025 - todo_api - INFO - ----->启动服务
+2026-04-13 15:00:57,025 - todo_api - INFO - ----->启动服务
+2026-04-13 15:01:00,261 - todo_api - INFO - ->ID:46d02e4a-4761-48e3-9dfd-3c153826dd15 - GET /
+2026-04-13 15:01:00,261 - todo_api - INFO - ->ID:46d02e4a-4761-48e3-9dfd-3c153826dd15 - GET /
+2026-04-13 15:01:00,262 - todo_api - INFO - <-ID:46d02e4a-4761-48e3-9dfd-3c153826dd15 - GET / - Status:404 - Time:0.58ms
+2026-04-13 15:01:00,262 - todo_api - INFO - <-ID:46d02e4a-4761-48e3-9dfd-3c153826dd15 - GET / - Status:404 - Time:0.58ms
+2026-04-13 15:01:00,440 - todo_api - INFO - ->ID:17e570c5-9dd8-446d-9a57-381ae87fa896 - GET /favicon.ico
+2026-04-13 15:01:00,440 - todo_api - INFO - ->ID:17e570c5-9dd8-446d-9a57-381ae87fa896 - GET /favicon.ico
+2026-04-13 15:01:00,440 - todo_api - INFO - <-ID:17e570c5-9dd8-446d-9a57-381ae87fa896 - GET /favicon.ico - Status:404 - Time:0.58ms
+2026-04-13 15:01:00,440 - todo_api - INFO - <-ID:17e570c5-9dd8-446d-9a57-381ae87fa896 - GET /favicon.ico - Status:404 - Time:0.58ms
+2026-04-13 15:01:13,127 - todo_api - INFO - ->ID:529f6b39-9739-46c6-9668-d051ea74ae88 - GET /docs
+2026-04-13 15:01:13,127 - todo_api - INFO - ->ID:529f6b39-9739-46c6-9668-d051ea74ae88 - GET /docs
+2026-04-13 15:01:13,128 - todo_api - INFO - <-ID:529f6b39-9739-46c6-9668-d051ea74ae88 - GET /docs - Status:200 - Time:0.85ms
+2026-04-13 15:01:13,128 - todo_api - INFO - <-ID:529f6b39-9739-46c6-9668-d051ea74ae88 - GET /docs - Status:200 - Time:0.85ms
+2026-04-13 15:01:13,318 - todo_api - INFO - ->ID:1f793c96-21c1-4c65-81aa-a5e3d1a34995 - GET /openapi.json
+2026-04-13 15:01:13,318 - todo_api - INFO - ->ID:1f793c96-21c1-4c65-81aa-a5e3d1a34995 - GET /openapi.json
+2026-04-13 15:01:13,327 - todo_api - INFO - <-ID:1f793c96-21c1-4c65-81aa-a5e3d1a34995 - GET /openapi.json - Status:200 - Time:9.29ms
+2026-04-13 15:01:13,327 - todo_api - INFO - <-ID:1f793c96-21c1-4c65-81aa-a5e3d1a34995 - GET /openapi.json - Status:200 - Time:9.29ms
+2026-04-13 15:01:19,063 - todo_api - INFO - ->ID:afda2fec-1f7b-4592-a22d-64901c3ac7eb - POST /todos/
+2026-04-13 15:01:19,063 - todo_api - INFO - ->ID:afda2fec-1f7b-4592-a22d-64901c3ac7eb - POST /todos/
+2026-04-13 15:01:19,065 - todo_api - INFO - <-ID:afda2fec-1f7b-4592-a22d-64901c3ac7eb - POST /todos/ - Status:201 - Time:1.81ms
+2026-04-13 15:01:19,065 - todo_api - INFO - <-ID:afda2fec-1f7b-4592-a22d-64901c3ac7eb - POST /todos/ - Status:201 - Time:1.81ms
+2026-04-13 15:01:26,894 - todo_api - INFO - ----->关闭服务
+2026-04-13 15:01:26,894 - todo_api - INFO - ----->关闭服务
+2026-04-15 16:50:21,320 - todo_api - INFO - ----->初始化数据库
+2026-04-15 16:50:21,320 - todo_api - INFO - ----->初始化数据库
+2026-04-15 16:50:21,432 - todo_api - INFO - ----->启动服务
+2026-04-15 16:50:21,432 - todo_api - INFO - ----->启动服务
+2026-04-15 16:50:26,285 - todo_api - INFO - ->ID:1c918fcc-8ded-4d37-857a-9c18eb2c4d9a - GET /
+2026-04-15 16:50:26,285 - todo_api - INFO - ->ID:1c918fcc-8ded-4d37-857a-9c18eb2c4d9a - GET /
+2026-04-15 16:50:26,286 - todo_api - INFO - <-ID:1c918fcc-8ded-4d37-857a-9c18eb2c4d9a - GET / - Status:404 - Time:0.99ms
+2026-04-15 16:50:26,286 - todo_api - INFO - <-ID:1c918fcc-8ded-4d37-857a-9c18eb2c4d9a - GET / - Status:404 - Time:0.99ms
+2026-04-15 16:50:26,433 - todo_api - INFO - ->ID:d17d718b-ba6c-4bb9-b3fc-3627a8b46100 - GET /favicon.ico
+2026-04-15 16:50:26,433 - todo_api - INFO - ->ID:d17d718b-ba6c-4bb9-b3fc-3627a8b46100 - GET /favicon.ico
+2026-04-15 16:50:26,433 - todo_api - INFO - <-ID:d17d718b-ba6c-4bb9-b3fc-3627a8b46100 - GET /favicon.ico - Status:404 - Time:0.66ms
+2026-04-15 16:50:26,433 - todo_api - INFO - <-ID:d17d718b-ba6c-4bb9-b3fc-3627a8b46100 - GET /favicon.ico - Status:404 - Time:0.66ms
+2026-04-15 16:50:31,318 - todo_api - INFO - ->ID:f18a607b-c31b-43c2-a82b-57dc87c7d099 - GET /docs
+2026-04-15 16:50:31,318 - todo_api - INFO - ->ID:f18a607b-c31b-43c2-a82b-57dc87c7d099 - GET /docs
+2026-04-15 16:50:31,319 - todo_api - INFO - <-ID:f18a607b-c31b-43c2-a82b-57dc87c7d099 - GET /docs - Status:200 - Time:0.85ms
+2026-04-15 16:50:31,319 - todo_api - INFO - <-ID:f18a607b-c31b-43c2-a82b-57dc87c7d099 - GET /docs - Status:200 - Time:0.85ms
+2026-04-15 16:50:33,149 - todo_api - INFO - ->ID:46388dd5-6c44-4613-bb70-414957db86b3 - GET /openapi.json
+2026-04-15 16:50:33,149 - todo_api - INFO - ->ID:46388dd5-6c44-4613-bb70-414957db86b3 - GET /openapi.json
+2026-04-15 16:50:33,156 - todo_api - INFO - <-ID:46388dd5-6c44-4613-bb70-414957db86b3 - GET /openapi.json - Status:200 - Time:6.70ms
+2026-04-15 16:50:33,156 - todo_api - INFO - <-ID:46388dd5-6c44-4613-bb70-414957db86b3 - GET /openapi.json - Status:200 - Time:6.70ms
+2026-04-15 16:50:53,918 - todo_api - INFO - ->ID:e4798acd-a530-4744-86f6-48bd4658ca5e - POST /todos/
+2026-04-15 16:50:53,918 - todo_api - INFO - ->ID:e4798acd-a530-4744-86f6-48bd4658ca5e - POST /todos/
+2026-04-15 16:50:53,939 - todo_api - INFO - <-ID:e4798acd-a530-4744-86f6-48bd4658ca5e - POST /todos/ - Status:201 - Time:21.08ms
+2026-04-15 16:50:53,939 - todo_api - INFO - <-ID:e4798acd-a530-4744-86f6-48bd4658ca5e - POST /todos/ - Status:201 - Time:21.08ms
+2026-04-15 16:52:50,147 - todo_api - INFO - ----->关闭服务
+2026-04-15 16:52:50,147 - todo_api - INFO - ----->关闭服务
+2026-04-15 19:23:45,776 - todo_api - INFO - ----->初始化数据库
+2026-04-15 19:23:45,776 - todo_api - INFO - ----->初始化数据库
+2026-04-15 19:23:45,922 - todo_api - INFO - ----->启动服务
+2026-04-15 19:23:45,922 - todo_api - INFO - ----->启动服务
+2026-04-15 19:24:46,134 - todo_api - INFO - ----->关闭服务
+2026-04-15 19:24:46,134 - todo_api - INFO - ----->关闭服务
+2026-04-15 19:24:47,856 - todo_api - INFO - ----->初始化数据库
+2026-04-15 19:24:47,856 - todo_api - INFO - ----->初始化数据库
+2026-04-15 19:24:47,899 - todo_api - INFO - ----->启动服务
+2026-04-15 19:24:47,899 - todo_api - INFO - ----->启动服务
+2026-04-15 19:25:09,375 - todo_api - INFO - ->ID:107afea2-db6a-4cb6-ad29-f36658f02243 - GET /
+2026-04-15 19:25:09,375 - todo_api - INFO - ->ID:107afea2-db6a-4cb6-ad29-f36658f02243 - GET /
+2026-04-15 19:25:09,376 - todo_api - INFO - <-ID:107afea2-db6a-4cb6-ad29-f36658f02243 - GET / - Status:404 - Time:0.61ms
+2026-04-15 19:25:09,376 - todo_api - INFO - <-ID:107afea2-db6a-4cb6-ad29-f36658f02243 - GET / - Status:404 - Time:0.61ms
+2026-04-15 19:25:12,936 - todo_api - INFO - ->ID:1a44e976-92e4-4d21-85b5-510187c758f9 - GET /docs
+2026-04-15 19:25:12,936 - todo_api - INFO - ->ID:1a44e976-92e4-4d21-85b5-510187c758f9 - GET /docs
+2026-04-15 19:25:12,938 - todo_api - INFO - <-ID:1a44e976-92e4-4d21-85b5-510187c758f9 - GET /docs - Status:200 - Time:1.56ms
+2026-04-15 19:25:12,938 - todo_api - INFO - <-ID:1a44e976-92e4-4d21-85b5-510187c758f9 - GET /docs - Status:200 - Time:1.56ms
+2026-04-15 19:25:13,129 - todo_api - INFO - ->ID:184e8d23-af40-4951-9f12-8d158ed956d6 - GET /openapi.json
+2026-04-15 19:25:13,129 - todo_api - INFO - ->ID:184e8d23-af40-4951-9f12-8d158ed956d6 - GET /openapi.json
+2026-04-15 19:25:13,141 - todo_api - INFO - <-ID:184e8d23-af40-4951-9f12-8d158ed956d6 - GET /openapi.json - Status:200 - Time:11.72ms
+2026-04-15 19:25:13,141 - todo_api - INFO - <-ID:184e8d23-af40-4951-9f12-8d158ed956d6 - GET /openapi.json - Status:200 - Time:11.72ms
+2026-04-15 19:25:40,438 - todo_api - INFO - ->ID:4a70abf1-8f07-437a-8db3-dc5be8421b14 - PUT /todos/1
+2026-04-15 19:25:40,438 - todo_api - INFO - ->ID:4a70abf1-8f07-437a-8db3-dc5be8421b14 - PUT /todos/1
+2026-04-15 19:25:40,449 - todo_api - INFO - <-ID:4a70abf1-8f07-437a-8db3-dc5be8421b14 - PUT /todos/1 - Status:404 - Time:11.06ms
+2026-04-15 19:25:40,449 - todo_api - INFO - <-ID:4a70abf1-8f07-437a-8db3-dc5be8421b14 - PUT /todos/1 - Status:404 - Time:11.06ms
+2026-04-15 19:26:20,865 - todo_api - INFO - ->ID:87f55a8b-9f87-4ff0-b00e-3682bead4b0f - POST /todos/
+2026-04-15 19:26:20,865 - todo_api - INFO - ->ID:87f55a8b-9f87-4ff0-b00e-3682bead4b0f - POST /todos/
+2026-04-15 19:26:20,881 - todo_api - INFO - <-ID:87f55a8b-9f87-4ff0-b00e-3682bead4b0f - POST /todos/ - Status:201 - Time:15.07ms
+2026-04-15 19:26:20,881 - todo_api - INFO - <-ID:87f55a8b-9f87-4ff0-b00e-3682bead4b0f - POST /todos/ - Status:201 - Time:15.07ms
+2026-04-15 19:26:41,945 - todo_api - INFO - ->ID:660f8d1a-b372-448c-b20e-074fe7ffada5 - GET /todos/
+2026-04-15 19:26:41,945 - todo_api - INFO - ->ID:660f8d1a-b372-448c-b20e-074fe7ffada5 - GET /todos/
+2026-04-15 19:26:41,951 - todo_api - INFO - <-ID:660f8d1a-b372-448c-b20e-074fe7ffada5 - GET /todos/ - Status:200 - Time:6.58ms
+2026-04-15 19:26:41,951 - todo_api - INFO - <-ID:660f8d1a-b372-448c-b20e-074fe7ffada5 - GET /todos/ - Status:200 - Time:6.58ms
+2026-04-15 19:26:55,249 - todo_api - INFO - ->ID:1e0faa2e-31d4-40b8-8a36-775b8a3af2c0 - GET /todos/1
+2026-04-15 19:26:55,249 - todo_api - INFO - ->ID:1e0faa2e-31d4-40b8-8a36-775b8a3af2c0 - GET /todos/1
+2026-04-15 19:26:55,254 - todo_api - INFO - <-ID:1e0faa2e-31d4-40b8-8a36-775b8a3af2c0 - GET /todos/1 - Status:200 - Time:4.32ms
+2026-04-15 19:26:55,254 - todo_api - INFO - <-ID:1e0faa2e-31d4-40b8-8a36-775b8a3af2c0 - GET /todos/1 - Status:200 - Time:4.32ms
+2026-04-15 19:27:21,929 - todo_api - INFO - ->ID:e9df7e07-db72-4f31-b5a4-2d07f72dedb1 - PUT /todos/1
+2026-04-15 19:27:21,929 - todo_api - INFO - ->ID:e9df7e07-db72-4f31-b5a4-2d07f72dedb1 - PUT /todos/1
+2026-04-15 19:27:21,930 - todo_api - INFO - <-ID:e9df7e07-db72-4f31-b5a4-2d07f72dedb1 - PUT /todos/1 - Status:422 - Time:0.59ms
+2026-04-15 19:27:21,930 - todo_api - INFO - <-ID:e9df7e07-db72-4f31-b5a4-2d07f72dedb1 - PUT /todos/1 - Status:422 - Time:0.59ms
+2026-04-15 19:28:06,117 - todo_api - INFO - ->ID:0f9a8342-d84c-4472-bf37-19dcc03ec420 - GET /todos/
+2026-04-15 19:28:06,117 - todo_api - INFO - ->ID:0f9a8342-d84c-4472-bf37-19dcc03ec420 - GET /todos/
+2026-04-15 19:28:06,121 - todo_api - INFO - <-ID:0f9a8342-d84c-4472-bf37-19dcc03ec420 - GET /todos/ - Status:200 - Time:4.20ms
+2026-04-15 19:28:06,121 - todo_api - INFO - <-ID:0f9a8342-d84c-4472-bf37-19dcc03ec420 - GET /todos/ - Status:200 - Time:4.20ms
+2026-04-15 19:28:40,677 - todo_api - INFO - ->ID:fa9a6242-050c-477e-a479-da2161a7647a - PUT /todos/1
+2026-04-15 19:28:40,677 - todo_api - INFO - ->ID:fa9a6242-050c-477e-a479-da2161a7647a - PUT /todos/1
+2026-04-15 19:28:40,677 - todo_api - INFO - <-ID:fa9a6242-050c-477e-a479-da2161a7647a - PUT /todos/1 - Status:422 - Time:0.63ms
+2026-04-15 19:28:40,677 - todo_api - INFO - <-ID:fa9a6242-050c-477e-a479-da2161a7647a - PUT /todos/1 - Status:422 - Time:0.63ms
+2026-04-15 19:28:59,389 - todo_api - INFO - ->ID:b234e75f-54fd-445d-8e8b-8936e0a95142 - GET /todos/1
+2026-04-15 19:28:59,389 - todo_api - INFO - ->ID:b234e75f-54fd-445d-8e8b-8936e0a95142 - GET /todos/1
+2026-04-15 19:28:59,391 - todo_api - INFO - <-ID:b234e75f-54fd-445d-8e8b-8936e0a95142 - GET /todos/1 - Status:200 - Time:2.87ms
+2026-04-15 19:28:59,391 - todo_api - INFO - <-ID:b234e75f-54fd-445d-8e8b-8936e0a95142 - GET /todos/1 - Status:200 - Time:2.87ms
+2026-04-15 19:29:11,042 - todo_api - INFO - ->ID:04ff0743-915c-4c42-a608-0629ab0a9470 - DELETE /todos/1
+2026-04-15 19:29:11,042 - todo_api - INFO - ->ID:04ff0743-915c-4c42-a608-0629ab0a9470 - DELETE /todos/1
+2026-04-15 19:29:11,052 - todo_api - INFO - <-ID:04ff0743-915c-4c42-a608-0629ab0a9470 - DELETE /todos/1 - Status:200 - Time:9.95ms
+2026-04-15 19:29:11,052 - todo_api - INFO - <-ID:04ff0743-915c-4c42-a608-0629ab0a9470 - DELETE /todos/1 - Status:200 - Time:9.95ms
+2026-04-15 19:34:25,960 - todo_api - INFO - ->ID:0f7548d5-36d1-49b8-afd1-5bbad0dcae70 - POST /todos/
+2026-04-15 19:34:25,960 - todo_api - INFO - ->ID:0f7548d5-36d1-49b8-afd1-5bbad0dcae70 - POST /todos/
+2026-04-15 19:34:25,967 - todo_api - INFO - <-ID:0f7548d5-36d1-49b8-afd1-5bbad0dcae70 - POST /todos/ - Status:201 - Time:6.34ms
+2026-04-15 19:34:25,967 - todo_api - INFO - <-ID:0f7548d5-36d1-49b8-afd1-5bbad0dcae70 - POST /todos/ - Status:201 - Time:6.34ms
+2026-04-15 19:34:52,884 - todo_api - INFO - ->ID:f4c6b079-3e5d-478d-9013-14213bb43250 - POST /todos/
+2026-04-15 19:34:52,884 - todo_api - INFO - ->ID:f4c6b079-3e5d-478d-9013-14213bb43250 - POST /todos/
+2026-04-15 19:34:52,896 - todo_api - INFO - <-ID:f4c6b079-3e5d-478d-9013-14213bb43250 - POST /todos/ - Status:201 - Time:11.49ms
+2026-04-15 19:34:52,896 - todo_api - INFO - <-ID:f4c6b079-3e5d-478d-9013-14213bb43250 - POST /todos/ - Status:201 - Time:11.49ms
+2026-04-15 19:35:09,093 - todo_api - INFO - ->ID:a89f4e68-ce20-4c8f-bcb2-a41c62a58ae6 - GET /todos/
+2026-04-15 19:35:09,093 - todo_api - INFO - ->ID:a89f4e68-ce20-4c8f-bcb2-a41c62a58ae6 - GET /todos/
+2026-04-15 19:35:09,096 - todo_api - INFO - <-ID:a89f4e68-ce20-4c8f-bcb2-a41c62a58ae6 - GET /todos/ - Status:200 - Time:2.62ms
+2026-04-15 19:35:09,096 - todo_api - INFO - <-ID:a89f4e68-ce20-4c8f-bcb2-a41c62a58ae6 - GET /todos/ - Status:200 - Time:2.62ms
+2026-04-15 19:35:21,262 - todo_api - INFO - ->ID:660cd32f-e20c-48e1-ae37-b7d0725862fe - GET /todos/2
+2026-04-15 19:35:21,262 - todo_api - INFO - ->ID:660cd32f-e20c-48e1-ae37-b7d0725862fe - GET /todos/2
+2026-04-15 19:35:21,265 - todo_api - INFO - <-ID:660cd32f-e20c-48e1-ae37-b7d0725862fe - GET /todos/2 - Status:200 - Time:2.43ms
+2026-04-15 19:35:21,265 - todo_api - INFO - <-ID:660cd32f-e20c-48e1-ae37-b7d0725862fe - GET /todos/2 - Status:200 - Time:2.43ms
+2026-04-15 19:35:27,112 - todo_api - INFO - ->ID:e07ead67-79be-4dfd-b2e3-f2c8c4357982 - GET /todos/3
+2026-04-15 19:35:27,112 - todo_api - INFO - ->ID:e07ead67-79be-4dfd-b2e3-f2c8c4357982 - GET /todos/3
+2026-04-15 19:35:27,115 - todo_api - INFO - <-ID:e07ead67-79be-4dfd-b2e3-f2c8c4357982 - GET /todos/3 - Status:200 - Time:2.34ms
+2026-04-15 19:35:27,115 - todo_api - INFO - <-ID:e07ead67-79be-4dfd-b2e3-f2c8c4357982 - GET /todos/3 - Status:200 - Time:2.34ms
+2026-04-15 19:35:38,605 - todo_api - INFO - ->ID:eda8ea48-b825-4d10-acf8-b7bf382c01aa - PUT /todos/2
+2026-04-15 19:35:38,605 - todo_api - INFO - ->ID:eda8ea48-b825-4d10-acf8-b7bf382c01aa - PUT /todos/2
+2026-04-15 19:35:38,606 - todo_api - INFO - <-ID:eda8ea48-b825-4d10-acf8-b7bf382c01aa - PUT /todos/2 - Status:422 - Time:0.60ms
+2026-04-15 19:35:38,606 - todo_api - INFO - <-ID:eda8ea48-b825-4d10-acf8-b7bf382c01aa - PUT /todos/2 - Status:422 - Time:0.60ms
+2026-04-15 19:35:58,639 - todo_api - INFO - ->ID:4762764d-ee5a-40d8-9ac1-2a7692d70bc8 - PUT /todos/2
+2026-04-15 19:35:58,639 - todo_api - INFO - ->ID:4762764d-ee5a-40d8-9ac1-2a7692d70bc8 - PUT /todos/2
+2026-04-15 19:35:58,640 - todo_api - INFO - <-ID:4762764d-ee5a-40d8-9ac1-2a7692d70bc8 - PUT /todos/2 - Status:422 - Time:0.96ms
+2026-04-15 19:35:58,640 - todo_api - INFO - <-ID:4762764d-ee5a-40d8-9ac1-2a7692d70bc8 - PUT /todos/2 - Status:422 - Time:0.96ms
+2026-04-15 19:38:12,477 - todo_api - INFO - ->ID:6736ebea-528c-4449-92e3-d8673976ac2d - PUT /todos/2
+2026-04-15 19:38:12,477 - todo_api - INFO - ->ID:6736ebea-528c-4449-92e3-d8673976ac2d - PUT /todos/2
+2026-04-15 19:38:12,478 - todo_api - INFO - <-ID:6736ebea-528c-4449-92e3-d8673976ac2d - PUT /todos/2 - Status:422 - Time:0.96ms
+2026-04-15 19:38:12,478 - todo_api - INFO - <-ID:6736ebea-528c-4449-92e3-d8673976ac2d - PUT /todos/2 - Status:422 - Time:0.96ms
+2026-04-15 19:39:53,408 - todo_api - INFO - ->ID:3e0020a1-e50b-4fbd-bb33-c4428ea00158 - PUT /todos/2
+2026-04-15 19:39:53,408 - todo_api - INFO - ->ID:3e0020a1-e50b-4fbd-bb33-c4428ea00158 - PUT /todos/2
+2026-04-15 19:39:53,416 - todo_api - INFO - <-ID:3e0020a1-e50b-4fbd-bb33-c4428ea00158 - PUT /todos/2 - Status:200 - Time:8.14ms
+2026-04-15 19:39:53,416 - todo_api - INFO - <-ID:3e0020a1-e50b-4fbd-bb33-c4428ea00158 - PUT /todos/2 - Status:200 - Time:8.14ms
+2026-04-15 19:40:52,471 - todo_api - INFO - ->ID:2098ab93-bc9e-4562-bd9b-2371fab01b56 - GET /todos/
+2026-04-15 19:40:52,471 - todo_api - INFO - ->ID:2098ab93-bc9e-4562-bd9b-2371fab01b56 - GET /todos/
+2026-04-15 19:40:52,474 - todo_api - INFO - <-ID:2098ab93-bc9e-4562-bd9b-2371fab01b56 - GET /todos/ - Status:200 - Time:2.98ms
+2026-04-15 19:40:52,474 - todo_api - INFO - <-ID:2098ab93-bc9e-4562-bd9b-2371fab01b56 - GET /todos/ - Status:200 - Time:2.98ms
+2026-04-15 19:40:56,283 - todo_api - INFO - ->ID:d19d6618-c12a-4599-8d1a-46ad4ce25ebc - GET /todos/
+2026-04-15 19:40:56,283 - todo_api - INFO - ->ID:d19d6618-c12a-4599-8d1a-46ad4ce25ebc - GET /todos/
+2026-04-15 19:40:56,289 - todo_api - INFO - <-ID:d19d6618-c12a-4599-8d1a-46ad4ce25ebc - GET /todos/ - Status:200 - Time:5.74ms
+2026-04-15 19:40:56,289 - todo_api - INFO - <-ID:d19d6618-c12a-4599-8d1a-46ad4ce25ebc - GET /todos/ - Status:200 - Time:5.74ms
+2026-04-15 19:41:04,378 - todo_api - INFO - ->ID:7dcae0ed-f789-4c2f-90c2-ccd3dffa4385 - DELETE /todos/2
+2026-04-15 19:41:04,378 - todo_api - INFO - ->ID:7dcae0ed-f789-4c2f-90c2-ccd3dffa4385 - DELETE /todos/2
+2026-04-15 19:41:04,383 - todo_api - INFO - <-ID:7dcae0ed-f789-4c2f-90c2-ccd3dffa4385 - DELETE /todos/2 - Status:200 - Time:4.64ms
+2026-04-15 19:41:04,383 - todo_api - INFO - <-ID:7dcae0ed-f789-4c2f-90c2-ccd3dffa4385 - DELETE /todos/2 - Status:200 - Time:4.64ms
+2026-04-15 19:41:11,940 - todo_api - INFO - ----->关闭服务
+2026-04-15 19:41:11,940 - todo_api - INFO - ----->关闭服务

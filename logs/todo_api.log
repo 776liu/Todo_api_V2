@@ -1,0 +1,513 @@
+2026-04-17 16:25:47,429 - todo_api - INFO - ----->初始化数据库
+2026-04-17 16:25:47,443 - todo_api - INFO - ----->启动服务
+2026-04-17 16:25:47,444 - todo_api - INFO - ->ID:103770ec-83c0-4922-97a0-35f9d0ee3068 - POST /
+2026-04-17 16:25:47,444 - todo_api - INFO - <-ID:103770ec-83c0-4922-97a0-35f9d0ee3068 - POST / - Status:404 - Time:0.48ms
+2026-04-17 16:25:47,569 - todo_api - INFO - ----->关闭服务
+2026-04-17 16:28:00,121 - todo_api - INFO - ----->初始化数据库
+2026-04-17 16:28:00,135 - todo_api - INFO - ----->启动服务
+2026-04-17 16:28:00,137 - todo_api - INFO - ->ID:fd8f291d-2508-428e-acd0-1e68bc053c8e - POST /todos/
+2026-04-17 16:28:00,202 - todo_api - INFO - <-ID:fd8f291d-2508-428e-acd0-1e68bc053c8e - POST /todos/ - Status:201 - Time:64.96ms
+2026-04-17 16:28:00,209 - todo_api - INFO - ----->关闭服务
+2026-04-17 16:47:52,994 - todo_api - INFO - ----->初始化数据库
+2026-04-17 16:47:53,021 - todo_api - INFO - ----->启动服务
+2026-04-17 16:47:53,022 - todo_api - INFO - ->ID:dba56a76-b824-488a-a6a8-168c35734cc0 - POST /todos/
+2026-04-17 16:47:53,047 - todo_api - INFO - <-ID:dba56a76-b824-488a-a6a8-168c35734cc0 - POST /todos/ - Status:201 - Time:24.96ms
+2026-04-17 16:47:53,050 - todo_api - INFO - ----->关闭服务
+2026-04-17 16:47:53,061 - todo_api - INFO - ----->初始化数据库
+2026-04-17 16:47:53,065 - todo_api - INFO - ----->启动服务
+2026-04-17 16:47:53,067 - todo_api - INFO - ->ID:5cca1adf-6cef-4012-980d-3201629fb58d - GET /todos/
+2026-04-17 16:47:53,073 - todo_api - INFO - <-ID:5cca1adf-6cef-4012-980d-3201629fb58d - GET /todos/ - Status:200 - Time:6.44ms
+2026-04-17 16:47:53,075 - todo_api - INFO - ----->关闭服务
+2026-04-17 16:47:53,080 - todo_api - INFO - ----->初始化数据库
+2026-04-17 16:47:53,085 - todo_api - INFO - ----->启动服务
+2026-04-17 16:47:53,213 - todo_api - INFO - ----->关闭服务
+2026-04-17 16:47:53,218 - todo_api - INFO - ----->初始化数据库
+2026-04-17 16:47:53,220 - todo_api - INFO - ----->启动服务
+2026-04-17 16:47:53,225 - todo_api - INFO - ----->关闭服务
+2026-04-17 16:48:24,968 - todo_api - INFO - ----->初始化数据库
+2026-04-17 16:48:25,001 - todo_api - INFO - ----->启动服务
+2026-04-17 16:48:25,003 - todo_api - INFO - ->ID:13b4334c-ae8f-4332-b57c-346fe7c8cd6f - POST /todos/
+2026-04-17 16:48:25,022 - todo_api - INFO - <-ID:13b4334c-ae8f-4332-b57c-346fe7c8cd6f - POST /todos/ - Status:201 - Time:19.01ms
+2026-04-17 16:48:25,027 - todo_api - INFO - ----->关闭服务
+2026-04-17 16:48:25,036 - todo_api - INFO - ----->初始化数据库
+2026-04-17 16:48:25,038 - todo_api - INFO - ----->启动服务
+2026-04-17 16:48:25,039 - todo_api - INFO - ->ID:19f118b7-3660-4612-8129-50c6a5c4ba45 - GET /todos/
+2026-04-17 16:48:25,045 - todo_api - INFO - <-ID:19f118b7-3660-4612-8129-50c6a5c4ba45 - GET /todos/ - Status:200 - Time:5.89ms
+2026-04-17 16:48:25,047 - todo_api - INFO - ----->关闭服务
+2026-04-17 16:48:25,053 - todo_api - INFO - ----->初始化数据库
+2026-04-17 16:48:25,058 - todo_api - INFO - ----->启动服务
+2026-04-17 16:48:25,178 - todo_api - INFO - ----->关闭服务
+2026-04-17 16:48:25,186 - todo_api - INFO - ----->初始化数据库
+2026-04-17 16:48:25,188 - todo_api - INFO - ----->启动服务
+2026-04-17 16:48:25,189 - todo_api - INFO - ->ID:aeaa7d1b-31ee-4440-84bb-3358f1a91929 - PUT /todos/
+2026-04-17 16:48:25,190 - todo_api - INFO - <-ID:aeaa7d1b-31ee-4440-84bb-3358f1a91929 - PUT /todos/ - Status:405 - Time:0.40ms
+2026-04-17 16:48:25,192 - todo_api - INFO - ----->关闭服务
+2026-04-19 15:08:34,247 - todo_api - INFO - ----->初始化数据库
+2026-04-19 15:08:34,255 - todo_api - INFO - ----->启动服务
+2026-04-19 15:08:34,256 - todo_api - INFO - ->ID:6bac25ab-4654-49de-9677-f4a8e015dff1 - POST /todos/
+2026-04-19 15:08:34,280 - todo_api - INFO - <-ID:6bac25ab-4654-49de-9677-f4a8e015dff1 - POST /todos/ - Status:201 - Time:24.14ms
+2026-04-19 15:08:34,282 - todo_api - INFO - ----->关闭服务
+2026-04-19 15:08:34,289 - todo_api - INFO - ----->初始化数据库
+2026-04-19 15:08:34,291 - todo_api - INFO - ----->启动服务
+2026-04-19 15:08:34,292 - todo_api - INFO - ->ID:7f33b827-0b20-4fad-ac31-1ab27895a501 - GET /todos/
+2026-04-19 15:08:34,296 - todo_api - INFO - <-ID:7f33b827-0b20-4fad-ac31-1ab27895a501 - GET /todos/ - Status:200 - Time:3.43ms
+2026-04-19 15:08:34,298 - todo_api - INFO - ----->关闭服务
+2026-04-19 15:08:34,303 - todo_api - INFO - ----->初始化数据库
+2026-04-19 15:08:34,308 - todo_api - INFO - ----->启动服务
+2026-04-19 15:08:34,385 - todo_api - INFO - ----->关闭服务
+2026-04-19 15:08:34,390 - todo_api - INFO - ----->初始化数据库
+2026-04-19 15:08:34,395 - todo_api - INFO - ----->启动服务
+2026-04-19 15:08:34,396 - todo_api - INFO - ->ID:22422a17-60fb-479f-af87-52a8e85782eb - PUT /todos/
+2026-04-19 15:08:34,396 - todo_api - INFO - <-ID:22422a17-60fb-479f-af87-52a8e85782eb - PUT /todos/ - Status:405 - Time:0.32ms
+2026-04-19 15:08:34,398 - todo_api - INFO - ----->关闭服务
+2026-04-19 15:27:36,737 - todo_api - INFO - ----->初始化数据库
+2026-04-19 15:27:36,757 - todo_api - INFO - ----->启动服务
+2026-04-19 15:27:36,759 - todo_api - INFO - ->ID:74737fb9-6d7b-4d31-bbcd-2d4076f06a8c - POST /todos/
+2026-04-19 15:27:36,771 - todo_api - INFO - <-ID:74737fb9-6d7b-4d31-bbcd-2d4076f06a8c - POST /todos/ - Status:201 - Time:11.92ms
+2026-04-19 15:27:36,772 - todo_api - INFO - ----->关闭服务
+2026-04-19 15:27:36,778 - todo_api - INFO - ----->初始化数据库
+2026-04-19 15:27:36,780 - todo_api - INFO - ----->启动服务
+2026-04-19 15:27:36,781 - todo_api - INFO - ->ID:4c0065bf-c27b-4c33-8700-a6006c1b9a44 - GET /todos/
+2026-04-19 15:27:36,786 - todo_api - INFO - <-ID:4c0065bf-c27b-4c33-8700-a6006c1b9a44 - GET /todos/ - Status:200 - Time:5.32ms
+2026-04-19 15:27:36,858 - todo_api - INFO - ----->关闭服务
+2026-04-19 15:27:36,864 - todo_api - INFO - ----->初始化数据库
+2026-04-19 15:27:36,868 - todo_api - INFO - ----->启动服务
+2026-04-19 15:27:36,869 - todo_api - INFO - ->ID:437bfd06-cda9-400d-9918-3c3b13298061 - POST /todos/
+2026-04-19 15:27:36,876 - todo_api - INFO - <-ID:437bfd06-cda9-400d-9918-3c3b13298061 - POST /todos/ - Status:201 - Time:6.76ms
+2026-04-19 15:27:36,877 - todo_api - INFO - ->ID:85c456d8-7226-4dc0-908a-1d30f4bcd4d2 - GET /todos/9
+2026-04-19 15:27:36,879 - todo_api - INFO - <-ID:85c456d8-7226-4dc0-908a-1d30f4bcd4d2 - GET /todos/9 - Status:200 - Time:2.35ms
+2026-04-19 15:27:36,881 - todo_api - INFO - ----->关闭服务
+2026-04-19 15:27:36,885 - todo_api - INFO - ----->初始化数据库
+2026-04-19 15:27:36,886 - todo_api - INFO - ----->启动服务
+2026-04-19 15:27:36,888 - todo_api - INFO - ->ID:a4697071-00d6-4ae0-a07a-75ce74cc592c - POST /todos/
+2026-04-19 15:27:36,893 - todo_api - INFO - <-ID:a4697071-00d6-4ae0-a07a-75ce74cc592c - POST /todos/ - Status:201 - Time:5.08ms
+2026-04-19 15:27:36,894 - todo_api - INFO - ->ID:44639e48-2a92-4e7a-bc11-61d784eb3ca6 - PUT /todos/10
+2026-04-19 15:27:36,902 - todo_api - INFO - <-ID:44639e48-2a92-4e7a-bc11-61d784eb3ca6 - PUT /todos/10 - Status:200 - Time:7.80ms
+2026-04-19 15:27:36,905 - todo_api - INFO - ----->关闭服务
+2026-04-19 15:28:06,883 - todo_api - INFO - ----->初始化数据库
+2026-04-19 15:28:06,905 - todo_api - INFO - ----->启动服务
+2026-04-19 15:28:06,906 - todo_api - INFO - ->ID:73a313bd-fc09-47ed-b62d-94a9fc82f826 - POST /todos/
+2026-04-19 15:28:06,916 - todo_api - INFO - <-ID:73a313bd-fc09-47ed-b62d-94a9fc82f826 - POST /todos/ - Status:201 - Time:9.60ms
+2026-04-19 15:28:06,917 - todo_api - INFO - ----->关闭服务
+2026-04-19 15:28:06,921 - todo_api - INFO - ----->初始化数据库
+2026-04-19 15:28:06,922 - todo_api - INFO - ----->启动服务
+2026-04-19 15:28:06,923 - todo_api - INFO - ->ID:9420c838-5985-4004-a141-9b8ec7a03c4c - GET /todos/
+2026-04-19 15:28:06,927 - todo_api - INFO - <-ID:9420c838-5985-4004-a141-9b8ec7a03c4c - GET /todos/ - Status:200 - Time:4.07ms
+2026-04-19 15:28:07,030 - todo_api - INFO - ----->关闭服务
+2026-04-19 15:28:07,036 - todo_api - INFO - ----->初始化数据库
+2026-04-19 15:28:07,038 - todo_api - INFO - ----->启动服务
+2026-04-19 15:28:07,038 - todo_api - INFO - ->ID:00d3d3f9-fcca-4ea5-87de-66251e9da69f - POST /todos/
+2026-04-19 15:28:07,042 - todo_api - INFO - <-ID:00d3d3f9-fcca-4ea5-87de-66251e9da69f - POST /todos/ - Status:201 - Time:3.93ms
+2026-04-19 15:28:07,043 - todo_api - INFO - ->ID:e6365fe2-6fe3-45bb-aada-57eebf6e8442 - GET /todos/12
+2026-04-19 15:28:07,045 - todo_api - INFO - <-ID:e6365fe2-6fe3-45bb-aada-57eebf6e8442 - GET /todos/12 - Status:200 - Time:2.02ms
+2026-04-19 15:28:07,046 - todo_api - INFO - ----->关闭服务
+2026-04-19 15:28:07,050 - todo_api - INFO - ----->初始化数据库
+2026-04-19 15:28:07,052 - todo_api - INFO - ----->启动服务
+2026-04-19 15:28:07,052 - todo_api - INFO - ->ID:0baf628d-c62b-4dbd-a610-866079db2135 - POST /todos/
+2026-04-19 15:28:07,057 - todo_api - INFO - <-ID:0baf628d-c62b-4dbd-a610-866079db2135 - POST /todos/ - Status:201 - Time:4.41ms
+2026-04-19 15:28:07,058 - todo_api - INFO - ->ID:5b6b0c3e-460b-4878-a966-bb8120562009 - PUT /todos/13
+2026-04-19 15:28:07,062 - todo_api - INFO - <-ID:5b6b0c3e-460b-4878-a966-bb8120562009 - PUT /todos/13 - Status:200 - Time:4.78ms
+2026-04-19 15:28:07,065 - todo_api - INFO - ----->关闭服务
+2026-04-19 15:29:04,577 - todo_api - INFO - ----->初始化数据库
+2026-04-19 15:29:04,581 - todo_api - INFO - ----->启动服务
+2026-04-19 15:29:04,582 - todo_api - INFO - ->ID:a6a4476c-046c-49c0-9e5d-2bc4090caeb2 - POST /todos/
+2026-04-19 15:29:04,591 - todo_api - INFO - <-ID:a6a4476c-046c-49c0-9e5d-2bc4090caeb2 - POST /todos/ - Status:201 - Time:8.66ms
+2026-04-19 15:29:04,592 - todo_api - INFO - ----->关闭服务
+2026-04-19 15:29:04,596 - todo_api - INFO - ----->初始化数据库
+2026-04-19 15:29:04,598 - todo_api - INFO - ----->启动服务
+2026-04-19 15:29:04,598 - todo_api - INFO - ->ID:cfa616fb-f1d8-44dc-8557-cd76a8eeeef5 - GET /todos/
+2026-04-19 15:29:04,601 - todo_api - INFO - <-ID:cfa616fb-f1d8-44dc-8557-cd76a8eeeef5 - GET /todos/ - Status:200 - Time:2.59ms
+2026-04-19 15:29:04,602 - todo_api - INFO - ----->关闭服务
+2026-04-19 15:29:04,621 - todo_api - INFO - ----->初始化数据库
+2026-04-19 15:29:04,625 - todo_api - INFO - ----->启动服务
+2026-04-19 15:29:04,626 - todo_api - INFO - ->ID:461e1450-ac9c-4073-b21e-2c5d479ab381 - POST /todos/
+2026-04-19 15:29:04,633 - todo_api - INFO - <-ID:461e1450-ac9c-4073-b21e-2c5d479ab381 - POST /todos/ - Status:201 - Time:6.86ms
+2026-04-19 15:29:04,634 - todo_api - INFO - ->ID:0105f1fe-ea86-4e52-be3f-abd74e8ba118 - GET /todos/15
+2026-04-19 15:29:04,638 - todo_api - INFO - <-ID:0105f1fe-ea86-4e52-be3f-abd74e8ba118 - GET /todos/15 - Status:200 - Time:3.56ms
+2026-04-19 15:29:04,640 - todo_api - INFO - ----->关闭服务
+2026-04-19 15:29:04,646 - todo_api - INFO - ----->初始化数据库
+2026-04-19 15:29:04,648 - todo_api - INFO - ----->启动服务
+2026-04-19 15:29:04,649 - todo_api - INFO - ->ID:be97fdda-22de-40a0-8e33-bd535ddfd837 - POST /todos/
+2026-04-19 15:29:04,654 - todo_api - INFO - <-ID:be97fdda-22de-40a0-8e33-bd535ddfd837 - POST /todos/ - Status:201 - Time:5.17ms
+2026-04-19 15:29:04,655 - todo_api - INFO - ->ID:df6cf30e-21af-4af4-a476-ce311d0d4805 - PUT /todos/16
+2026-04-19 15:29:04,660 - todo_api - INFO - <-ID:df6cf30e-21af-4af4-a476-ce311d0d4805 - PUT /todos/16 - Status:200 - Time:5.04ms
+2026-04-19 15:29:04,661 - todo_api - INFO - ----->关闭服务
+2026-04-19 15:52:59,226 - todo_api - INFO - ----->初始化数据库
+2026-04-19 15:52:59,260 - todo_api - INFO - ----->启动服务
+2026-04-19 15:52:59,261 - todo_api - INFO - ->ID:fb13ee8b-a39a-412c-8010-94d476512ff1 - POST /todos/
+2026-04-19 15:52:59,271 - todo_api - INFO - <-ID:fb13ee8b-a39a-412c-8010-94d476512ff1 - POST /todos/ - Status:201 - Time:9.36ms
+2026-04-19 15:52:59,272 - todo_api - INFO - ----->关闭服务
+2026-04-19 15:52:59,277 - todo_api - INFO - ----->初始化数据库
+2026-04-19 15:52:59,280 - todo_api - INFO - ----->启动服务
+2026-04-19 15:52:59,282 - todo_api - INFO - ->ID:4358e9f0-a9a5-4f3d-a502-d13655bc1d77 - GET /todos/
+2026-04-19 15:52:59,285 - todo_api - INFO - <-ID:4358e9f0-a9a5-4f3d-a502-d13655bc1d77 - GET /todos/ - Status:200 - Time:3.35ms
+2026-04-19 15:52:59,287 - todo_api - INFO - ----->关闭服务
+2026-04-19 15:52:59,291 - todo_api - INFO - ----->初始化数据库
+2026-04-19 15:52:59,295 - todo_api - INFO - ----->启动服务
+2026-04-19 15:52:59,296 - todo_api - INFO - ->ID:a8c99e22-b6a8-45a4-a9eb-5f16dbb70afe - POST /todos/
+2026-04-19 15:52:59,301 - todo_api - INFO - <-ID:a8c99e22-b6a8-45a4-a9eb-5f16dbb70afe - POST /todos/ - Status:201 - Time:5.87ms
+2026-04-19 15:52:59,302 - todo_api - INFO - ->ID:d108fddc-b77d-440e-97b5-d72c3fe49432 - GET /todos/2
+2026-04-19 15:52:59,304 - todo_api - INFO - <-ID:d108fddc-b77d-440e-97b5-d72c3fe49432 - GET /todos/2 - Status:200 - Time:1.88ms
+2026-04-19 15:52:59,305 - todo_api - INFO - ----->关闭服务
+2026-04-19 15:52:59,309 - todo_api - INFO - ----->初始化数据库
+2026-04-19 15:52:59,310 - todo_api - INFO - ----->启动服务
+2026-04-19 15:52:59,312 - todo_api - INFO - ->ID:cde4d667-b15d-4688-a637-7142d5cd9098 - POST /todos/
+2026-04-19 15:52:59,316 - todo_api - INFO - <-ID:cde4d667-b15d-4688-a637-7142d5cd9098 - POST /todos/ - Status:201 - Time:4.30ms
+2026-04-19 15:52:59,317 - todo_api - INFO - ->ID:b740f3a2-1c94-4e62-ad80-9bc9638db290 - PUT /todos/3
+2026-04-19 15:52:59,323 - todo_api - INFO - <-ID:b740f3a2-1c94-4e62-ad80-9bc9638db290 - PUT /todos/3 - Status:200 - Time:5.57ms
+2026-04-19 15:52:59,324 - todo_api - INFO - ----->关闭服务
+2026-04-19 15:52:59,328 - todo_api - INFO - ----->初始化数据库
+2026-04-19 15:52:59,329 - todo_api - INFO - ----->启动服务
+2026-04-19 15:52:59,330 - todo_api - INFO - ->ID:b3a16801-8ffe-4c76-aa2b-3645fb062a21 - POST /todos/
+2026-04-19 15:52:59,334 - todo_api - INFO - <-ID:b3a16801-8ffe-4c76-aa2b-3645fb062a21 - POST /todos/ - Status:201 - Time:4.12ms
+2026-04-19 15:52:59,335 - todo_api - INFO - ->ID:b94825c5-d29a-4113-85b0-2218aed924e9 - DELETE /todos/4
+2026-04-19 15:52:59,339 - todo_api - INFO - <-ID:b94825c5-d29a-4113-85b0-2218aed924e9 - DELETE /todos/4 - Status:200 - Time:3.51ms
+2026-04-19 15:52:59,340 - todo_api - INFO - ----->关闭服务
+2026-04-19 15:54:24,967 - todo_api - INFO - ----->初始化数据库
+2026-04-19 15:54:24,997 - todo_api - INFO - ----->启动服务
+2026-04-19 15:54:24,999 - todo_api - INFO - ->ID:7779c450-5953-4794-a8a1-bbd6b8d80e1a - POST /todos/
+2026-04-19 15:54:25,013 - todo_api - INFO - <-ID:7779c450-5953-4794-a8a1-bbd6b8d80e1a - POST /todos/ - Status:201 - Time:13.46ms
+2026-04-19 15:54:25,015 - todo_api - INFO - ----->关闭服务
+2026-04-19 15:54:25,020 - todo_api - INFO - ----->初始化数据库
+2026-04-19 15:54:25,021 - todo_api - INFO - ----->启动服务
+2026-04-19 15:54:25,022 - todo_api - INFO - ->ID:ea44aee9-2f08-4025-adcd-6f8bd8cde3ba - GET /todos/
+2026-04-19 15:54:25,025 - todo_api - INFO - <-ID:ea44aee9-2f08-4025-adcd-6f8bd8cde3ba - GET /todos/ - Status:200 - Time:3.24ms
+2026-04-19 15:54:25,028 - todo_api - INFO - ----->关闭服务
+2026-04-19 15:54:25,032 - todo_api - INFO - ----->初始化数据库
+2026-04-19 15:54:25,034 - todo_api - INFO - ----->启动服务
+2026-04-19 15:54:25,035 - todo_api - INFO - ->ID:5caa30d0-d6c5-454b-bd4a-2370acf7ee09 - POST /todos/
+2026-04-19 15:54:25,039 - todo_api - INFO - <-ID:5caa30d0-d6c5-454b-bd4a-2370acf7ee09 - POST /todos/ - Status:201 - Time:4.35ms
+2026-04-19 15:54:25,040 - todo_api - INFO - ->ID:a6cf4672-56d0-4dd2-9f9b-d640cf964fef - GET /todos/6
+2026-04-19 15:54:25,042 - todo_api - INFO - <-ID:a6cf4672-56d0-4dd2-9f9b-d640cf964fef - GET /todos/6 - Status:200 - Time:2.23ms
+2026-04-19 15:54:25,043 - todo_api - INFO - ----->关闭服务
+2026-04-19 15:54:25,047 - todo_api - INFO - ----->初始化数据库
+2026-04-19 15:54:25,048 - todo_api - INFO - ----->启动服务
+2026-04-19 15:54:25,049 - todo_api - INFO - ->ID:4156d2d9-8e2e-4094-86ed-e4970c695247 - POST /todos/
+2026-04-19 15:54:25,052 - todo_api - INFO - <-ID:4156d2d9-8e2e-4094-86ed-e4970c695247 - POST /todos/ - Status:201 - Time:3.42ms
+2026-04-19 15:54:25,053 - todo_api - INFO - ->ID:4ab1540d-9637-4f12-973d-dfd2c30ac6de - PUT /todos/7
+2026-04-19 15:54:25,059 - todo_api - INFO - <-ID:4ab1540d-9637-4f12-973d-dfd2c30ac6de - PUT /todos/7 - Status:200 - Time:5.56ms
+2026-04-19 15:54:25,060 - todo_api - INFO - ----->关闭服务
+2026-04-19 15:54:25,063 - todo_api - INFO - ----->初始化数据库
+2026-04-19 15:54:25,065 - todo_api - INFO - ----->启动服务
+2026-04-19 15:54:25,066 - todo_api - INFO - ->ID:71f2e21f-ff5d-431a-b432-aaf137812d6f - POST /todos/
+2026-04-19 15:54:25,070 - todo_api - INFO - <-ID:71f2e21f-ff5d-431a-b432-aaf137812d6f - POST /todos/ - Status:201 - Time:3.67ms
+2026-04-19 15:54:25,070 - todo_api - INFO - ->ID:0cbd42d4-2a5d-4c3a-a342-0089ac888b5c - DELETE /todos/8
+2026-04-19 15:54:25,075 - todo_api - INFO - <-ID:0cbd42d4-2a5d-4c3a-a342-0089ac888b5c - DELETE /todos/8 - Status:200 - Time:4.59ms
+2026-04-19 15:54:25,076 - todo_api - INFO - ----->关闭服务
+2026-04-19 15:57:05,889 - todo_api - INFO - ----->初始化数据库
+2026-04-19 15:57:05,894 - todo_api - INFO - ----->启动服务
+2026-04-19 15:57:05,897 - todo_api - INFO - ->ID:7daf8feb-f78e-4813-8b4c-348f8eed32e8 - POST /todos/
+2026-04-19 15:57:05,916 - todo_api - INFO - <-ID:7daf8feb-f78e-4813-8b4c-348f8eed32e8 - POST /todos/ - Status:201 - Time:19.32ms
+2026-04-19 15:57:05,920 - todo_api - INFO - ----->关闭服务
+2026-04-19 15:57:05,927 - todo_api - INFO - ----->初始化数据库
+2026-04-19 15:57:05,930 - todo_api - INFO - ----->启动服务
+2026-04-19 15:57:05,931 - todo_api - INFO - ->ID:d7306e3e-7ea1-4dcb-932f-606fc9aeebb8 - GET /todos/
+2026-04-19 15:57:05,935 - todo_api - INFO - <-ID:d7306e3e-7ea1-4dcb-932f-606fc9aeebb8 - GET /todos/ - Status:200 - Time:4.14ms
+2026-04-19 15:57:05,937 - todo_api - INFO - ----->关闭服务
+2026-04-19 15:57:05,953 - todo_api - INFO - ----->初始化数据库
+2026-04-19 15:57:05,956 - todo_api - INFO - ----->启动服务
+2026-04-19 15:57:05,957 - todo_api - INFO - ->ID:fd3dbe79-e5c2-4fab-9dc6-51a115cad3c8 - POST /todos/
+2026-04-19 15:57:05,963 - todo_api - INFO - <-ID:fd3dbe79-e5c2-4fab-9dc6-51a115cad3c8 - POST /todos/ - Status:201 - Time:6.06ms
+2026-04-19 15:57:05,966 - todo_api - INFO - ->ID:0e5c45dc-f150-4cf7-bf98-d60442518f6b - GET /todos/10
+2026-04-19 15:57:05,969 - todo_api - INFO - <-ID:0e5c45dc-f150-4cf7-bf98-d60442518f6b - GET /todos/10 - Status:200 - Time:3.17ms
+2026-04-19 15:57:05,970 - todo_api - INFO - ----->关闭服务
+2026-04-19 15:57:05,978 - todo_api - INFO - ----->初始化数据库
+2026-04-19 15:57:05,981 - todo_api - INFO - ----->启动服务
+2026-04-19 15:57:05,982 - todo_api - INFO - ->ID:66bf4fef-dfd8-410a-a766-65032fb69c72 - POST /todos/
+2026-04-19 15:57:05,987 - todo_api - INFO - <-ID:66bf4fef-dfd8-410a-a766-65032fb69c72 - POST /todos/ - Status:201 - Time:5.42ms
+2026-04-19 15:57:05,990 - todo_api - INFO - ->ID:857df5e8-2416-4436-84c0-193b83920371 - PUT /todos/11
+2026-04-19 15:57:05,999 - todo_api - INFO - <-ID:857df5e8-2416-4436-84c0-193b83920371 - PUT /todos/11 - Status:200 - Time:9.56ms
+2026-04-19 15:57:06,001 - todo_api - INFO - ----->关闭服务
+2026-04-19 15:57:06,008 - todo_api - INFO - ----->初始化数据库
+2026-04-19 15:57:06,011 - todo_api - INFO - ----->启动服务
+2026-04-19 15:57:06,012 - todo_api - INFO - ->ID:eb5be80c-fd16-4fcd-8abc-a88ef7c65ff0 - POST /todos/
+2026-04-19 15:57:06,017 - todo_api - INFO - <-ID:eb5be80c-fd16-4fcd-8abc-a88ef7c65ff0 - POST /todos/ - Status:201 - Time:5.29ms
+2026-04-19 15:57:06,018 - todo_api - INFO - ->ID:dda4870b-2321-4092-829e-6c23c3c3656f - DELETE /todos/12
+2026-04-19 15:57:06,022 - todo_api - INFO - <-ID:dda4870b-2321-4092-829e-6c23c3c3656f - DELETE /todos/12 - Status:200 - Time:4.08ms
+2026-04-19 15:57:06,023 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:40:33,078 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:40:33,097 - todo_api - INFO - ----->启动服务
+2026-04-19 16:40:33,101 - todo_api - INFO - ->ID:1b9cc867-95bf-41c8-9cb9-7af7957d67ac - POST /todos/
+2026-04-19 16:40:33,115 - todo_api - INFO - <-ID:1b9cc867-95bf-41c8-9cb9-7af7957d67ac - POST /todos/ - Status:201 - Time:13.91ms
+2026-04-19 16:40:33,116 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:40:33,124 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:40:33,126 - todo_api - INFO - ----->启动服务
+2026-04-19 16:40:33,129 - todo_api - INFO - ->ID:500dbdda-150d-497d-90cb-155f3bf4dc78 - GET /todos/
+2026-04-19 16:40:33,135 - todo_api - INFO - <-ID:500dbdda-150d-497d-90cb-155f3bf4dc78 - GET /todos/ - Status:200 - Time:6.09ms
+2026-04-19 16:40:33,137 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:40:33,143 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:40:33,145 - todo_api - INFO - ----->启动服务
+2026-04-19 16:40:33,147 - todo_api - INFO - ->ID:a81eaf79-885f-4b44-9311-6e8ee55de486 - POST /todos/
+2026-04-19 16:40:33,153 - todo_api - INFO - <-ID:a81eaf79-885f-4b44-9311-6e8ee55de486 - POST /todos/ - Status:201 - Time:5.81ms
+2026-04-19 16:40:33,154 - todo_api - INFO - ->ID:9a6ca162-ed63-4493-9b93-49f4ae2b67e0 - GET /todos/14
+2026-04-19 16:40:33,156 - todo_api - INFO - <-ID:9a6ca162-ed63-4493-9b93-49f4ae2b67e0 - GET /todos/14 - Status:200 - Time:2.02ms
+2026-04-19 16:40:33,157 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:40:33,162 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:40:33,164 - todo_api - INFO - ----->启动服务
+2026-04-19 16:40:33,166 - todo_api - INFO - ->ID:f74163d3-9087-4b53-9ef8-04925b003680 - POST /todos/
+2026-04-19 16:40:33,174 - todo_api - INFO - <-ID:f74163d3-9087-4b53-9ef8-04925b003680 - POST /todos/ - Status:201 - Time:8.41ms
+2026-04-19 16:40:33,175 - todo_api - INFO - ->ID:3b587584-e45b-4aeb-a256-4949e45a4708 - GET /todos/
+2026-04-19 16:40:33,179 - todo_api - INFO - <-ID:3b587584-e45b-4aeb-a256-4949e45a4708 - GET /todos/ - Status:200 - Time:3.81ms
+2026-04-19 16:40:33,180 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:40:33,184 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:40:33,187 - todo_api - INFO - ----->启动服务
+2026-04-19 16:40:33,189 - todo_api - INFO - ->ID:5efdef90-2498-4311-8678-c7b1b8810143 - POST /todos/
+2026-04-19 16:40:33,193 - todo_api - INFO - <-ID:5efdef90-2498-4311-8678-c7b1b8810143 - POST /todos/ - Status:201 - Time:4.96ms
+2026-04-19 16:40:33,194 - todo_api - INFO - ->ID:988062a8-9acf-4d2b-9b37-be6dfa0b256b - POST /todos/
+2026-04-19 16:40:33,198 - todo_api - INFO - <-ID:988062a8-9acf-4d2b-9b37-be6dfa0b256b - POST /todos/ - Status:201 - Time:3.81ms
+2026-04-19 16:40:33,199 - todo_api - INFO - ->ID:ddaffe19-79da-4cb5-8843-208bf8071013 - GET /todos/
+2026-04-19 16:40:33,201 - todo_api - INFO - <-ID:ddaffe19-79da-4cb5-8843-208bf8071013 - GET /todos/ - Status:200 - Time:2.05ms
+2026-04-19 16:40:33,203 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:40:33,214 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:40:33,216 - todo_api - INFO - ----->启动服务
+2026-04-19 16:40:33,217 - todo_api - INFO - ->ID:3c48714b-b0bd-4b2a-a751-c4317a277efd - POST /todos/
+2026-04-19 16:40:33,222 - todo_api - INFO - <-ID:3c48714b-b0bd-4b2a-a751-c4317a277efd - POST /todos/ - Status:201 - Time:5.18ms
+2026-04-19 16:40:33,224 - todo_api - INFO - ->ID:7f2f5f4e-6919-485c-b91a-0402486df6fd - PUT /todos/18
+2026-04-19 16:40:33,231 - todo_api - INFO - <-ID:7f2f5f4e-6919-485c-b91a-0402486df6fd - PUT /todos/18 - Status:200 - Time:6.98ms
+2026-04-19 16:40:33,232 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:40:33,237 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:40:33,239 - todo_api - INFO - ----->启动服务
+2026-04-19 16:40:33,241 - todo_api - INFO - ->ID:dd131cc5-c306-4f65-9396-4c43eb417759 - POST /todos/
+2026-04-19 16:40:33,244 - todo_api - INFO - <-ID:dd131cc5-c306-4f65-9396-4c43eb417759 - POST /todos/ - Status:201 - Time:3.67ms
+2026-04-19 16:40:33,247 - todo_api - INFO - ->ID:fcb13e0e-29fe-4ba4-925b-c4b585a4a42b - PUT /todos/19
+2026-04-19 16:40:33,252 - todo_api - INFO - <-ID:fcb13e0e-29fe-4ba4-925b-c4b585a4a42b - PUT /todos/19 - Status:200 - Time:4.37ms
+2026-04-19 16:40:33,253 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:40:33,257 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:40:33,259 - todo_api - INFO - ----->启动服务
+2026-04-19 16:40:33,262 - todo_api - INFO - ->ID:e17aa8a2-9b76-4026-8b5b-eb627af9a95f - POST /todos/
+2026-04-19 16:40:33,265 - todo_api - INFO - <-ID:e17aa8a2-9b76-4026-8b5b-eb627af9a95f - POST /todos/ - Status:201 - Time:3.55ms
+2026-04-19 16:40:33,267 - todo_api - INFO - ->ID:38789321-3684-4980-8a68-94b8b6cfa57c - DELETE /todos/20
+2026-04-19 16:40:33,273 - todo_api - INFO - <-ID:38789321-3684-4980-8a68-94b8b6cfa57c - DELETE /todos/20 - Status:200 - Time:6.32ms
+2026-04-19 16:40:33,274 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:40:33,278 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:40:33,280 - todo_api - INFO - ----->启动服务
+2026-04-19 16:40:33,281 - todo_api - INFO - ->ID:20e3dd7c-7691-4159-987c-db1faafb3af1 - GET /todos/999
+2026-04-19 16:40:33,283 - todo_api - INFO - <-ID:20e3dd7c-7691-4159-987c-db1faafb3af1 - GET /todos/999 - Status:404 - Time:2.04ms
+2026-04-19 16:40:33,284 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:40:33,288 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:40:33,290 - todo_api - INFO - ----->启动服务
+2026-04-19 16:40:33,291 - todo_api - INFO - ->ID:c6ebcce8-0851-44ed-8581-69d49a0a316f - PUT /todos/999
+2026-04-19 16:40:33,293 - todo_api - INFO - <-ID:c6ebcce8-0851-44ed-8581-69d49a0a316f - PUT /todos/999 - Status:404 - Time:2.05ms
+2026-04-19 16:40:33,294 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:40:33,299 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:40:33,300 - todo_api - INFO - ----->启动服务
+2026-04-19 16:40:33,301 - todo_api - INFO - ->ID:58415f9a-f667-4d21-86c1-3e8481617fd2 - DELETE /todos/999
+2026-04-19 16:40:33,305 - todo_api - INFO - <-ID:58415f9a-f667-4d21-86c1-3e8481617fd2 - DELETE /todos/999 - Status:404 - Time:3.26ms
+2026-04-19 16:40:33,306 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:40:48,550 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:40:48,576 - todo_api - INFO - ----->启动服务
+2026-04-19 16:40:48,578 - todo_api - INFO - ->ID:96243627-21ac-4762-905a-045b5a311cba - POST /todos/
+2026-04-19 16:40:48,591 - todo_api - INFO - <-ID:96243627-21ac-4762-905a-045b5a311cba - POST /todos/ - Status:201 - Time:13.01ms
+2026-04-19 16:40:48,594 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:40:48,598 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:40:48,600 - todo_api - INFO - ----->启动服务
+2026-04-19 16:40:48,601 - todo_api - INFO - ->ID:a7e30b6c-d3e6-4722-bc17-ed789b4c578f - GET /todos/
+2026-04-19 16:40:48,605 - todo_api - INFO - <-ID:a7e30b6c-d3e6-4722-bc17-ed789b4c578f - GET /todos/ - Status:200 - Time:3.92ms
+2026-04-19 16:40:48,606 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:40:48,609 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:40:48,611 - todo_api - INFO - ----->启动服务
+2026-04-19 16:40:48,612 - todo_api - INFO - ->ID:3e88e2a9-079f-40b5-a047-6f9dbbf0b421 - POST /todos/
+2026-04-19 16:40:48,616 - todo_api - INFO - <-ID:3e88e2a9-079f-40b5-a047-6f9dbbf0b421 - POST /todos/ - Status:201 - Time:3.87ms
+2026-04-19 16:40:48,617 - todo_api - INFO - ->ID:4ce861f1-997a-4b0a-af91-fbc5ea2f1155 - GET /todos/22
+2026-04-19 16:40:48,619 - todo_api - INFO - <-ID:4ce861f1-997a-4b0a-af91-fbc5ea2f1155 - GET /todos/22 - Status:200 - Time:2.44ms
+2026-04-19 16:40:48,620 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:40:48,624 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:40:48,625 - todo_api - INFO - ----->启动服务
+2026-04-19 16:40:48,626 - todo_api - INFO - ->ID:7ee57edb-b948-4f9e-a84a-28ee9ce5f625 - POST /todos/
+2026-04-19 16:40:48,630 - todo_api - INFO - <-ID:7ee57edb-b948-4f9e-a84a-28ee9ce5f625 - POST /todos/ - Status:201 - Time:3.89ms
+2026-04-19 16:40:48,631 - todo_api - INFO - ->ID:09703738-5bd3-4295-b35b-819ad0c05ffe - GET /todos/
+2026-04-19 16:40:48,634 - todo_api - INFO - <-ID:09703738-5bd3-4295-b35b-819ad0c05ffe - GET /todos/ - Status:200 - Time:2.70ms
+2026-04-19 16:40:48,635 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:40:48,638 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:40:48,640 - todo_api - INFO - ----->启动服务
+2026-04-19 16:40:48,641 - todo_api - INFO - ->ID:7d6c1474-d4b5-4d13-9827-b035052cf131 - POST /todos/
+2026-04-19 16:40:48,645 - todo_api - INFO - <-ID:7d6c1474-d4b5-4d13-9827-b035052cf131 - POST /todos/ - Status:201 - Time:3.87ms
+2026-04-19 16:40:48,646 - todo_api - INFO - ->ID:e18dbd2e-e555-493f-bcf6-853f320f3245 - POST /todos/
+2026-04-19 16:40:48,649 - todo_api - INFO - <-ID:e18dbd2e-e555-493f-bcf6-853f320f3245 - POST /todos/ - Status:201 - Time:3.50ms
+2026-04-19 16:40:48,650 - todo_api - INFO - ->ID:1fddf69b-20fc-45de-ba3c-c684f0e5ed82 - GET /todos/
+2026-04-19 16:40:48,654 - todo_api - INFO - <-ID:1fddf69b-20fc-45de-ba3c-c684f0e5ed82 - GET /todos/ - Status:200 - Time:4.24ms
+2026-04-19 16:40:48,656 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:40:48,659 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:40:48,661 - todo_api - INFO - ----->启动服务
+2026-04-19 16:40:48,662 - todo_api - INFO - ->ID:7d81ab51-7db9-4819-b224-8670e1f639f1 - POST /todos/
+2026-04-19 16:40:48,666 - todo_api - INFO - <-ID:7d81ab51-7db9-4819-b224-8670e1f639f1 - POST /todos/ - Status:201 - Time:4.16ms
+2026-04-19 16:40:48,667 - todo_api - INFO - ->ID:f19219f9-9ff9-4be5-b360-eacfb7058413 - PUT /todos/26
+2026-04-19 16:40:48,673 - todo_api - INFO - <-ID:f19219f9-9ff9-4be5-b360-eacfb7058413 - PUT /todos/26 - Status:200 - Time:5.77ms
+2026-04-19 16:40:48,674 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:40:48,677 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:40:48,679 - todo_api - INFO - ----->启动服务
+2026-04-19 16:40:48,680 - todo_api - INFO - ->ID:b483509a-de4c-4057-bb70-1bbfe2cb2f74 - POST /todos/
+2026-04-19 16:40:48,684 - todo_api - INFO - <-ID:b483509a-de4c-4057-bb70-1bbfe2cb2f74 - POST /todos/ - Status:201 - Time:4.04ms
+2026-04-19 16:40:48,685 - todo_api - INFO - ->ID:79f481c8-d10d-4874-894c-4f74097e0450 - PUT /todos/27
+2026-04-19 16:40:48,689 - todo_api - INFO - <-ID:79f481c8-d10d-4874-894c-4f74097e0450 - PUT /todos/27 - Status:200 - Time:3.92ms
+2026-04-19 16:40:48,690 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:40:48,694 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:40:48,695 - todo_api - INFO - ----->启动服务
+2026-04-19 16:40:48,696 - todo_api - INFO - ->ID:ec0c9e69-2711-490d-ad58-9cefd5344c71 - POST /todos/
+2026-04-19 16:40:48,699 - todo_api - INFO - <-ID:ec0c9e69-2711-490d-ad58-9cefd5344c71 - POST /todos/ - Status:201 - Time:3.17ms
+2026-04-19 16:40:48,700 - todo_api - INFO - ->ID:0af046db-b467-4245-abe7-702955dfd7fb - DELETE /todos/28
+2026-04-19 16:40:48,704 - todo_api - INFO - <-ID:0af046db-b467-4245-abe7-702955dfd7fb - DELETE /todos/28 - Status:200 - Time:3.99ms
+2026-04-19 16:40:48,705 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:40:48,708 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:40:48,710 - todo_api - INFO - ----->启动服务
+2026-04-19 16:40:48,711 - todo_api - INFO - ->ID:df4f14cf-2fc9-4439-8384-e582e8c78762 - GET /todos/999
+2026-04-19 16:40:48,713 - todo_api - INFO - <-ID:df4f14cf-2fc9-4439-8384-e582e8c78762 - GET /todos/999 - Status:404 - Time:1.94ms
+2026-04-19 16:40:48,713 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:40:48,717 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:40:48,718 - todo_api - INFO - ----->启动服务
+2026-04-19 16:40:48,721 - todo_api - INFO - ->ID:7108e63a-709d-40b6-a4ae-7f3f5ee9443b - PUT /todos/999
+2026-04-19 16:40:48,724 - todo_api - INFO - <-ID:7108e63a-709d-40b6-a4ae-7f3f5ee9443b - PUT /todos/999 - Status:404 - Time:2.74ms
+2026-04-19 16:40:48,725 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:40:48,729 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:40:48,730 - todo_api - INFO - ----->启动服务
+2026-04-19 16:40:48,731 - todo_api - INFO - ->ID:cde4f928-0bfa-4b48-8080-d229f1a7e921 - DELETE /todos/999
+2026-04-19 16:40:48,734 - todo_api - INFO - <-ID:cde4f928-0bfa-4b48-8080-d229f1a7e921 - DELETE /todos/999 - Status:404 - Time:2.76ms
+2026-04-19 16:40:48,735 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:47:09,793 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:47:09,819 - todo_api - INFO - ----->启动服务
+2026-04-19 16:47:09,821 - todo_api - INFO - ->ID:013ba5ef-45c5-4de6-9a78-8f3762a8cdc6 - POST /todos/
+2026-04-19 16:47:09,833 - todo_api - INFO - <-ID:013ba5ef-45c5-4de6-9a78-8f3762a8cdc6 - POST /todos/ - Status:201 - Time:11.68ms
+2026-04-19 16:47:09,834 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:47:09,840 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:47:09,842 - todo_api - INFO - ----->启动服务
+2026-04-19 16:47:09,843 - todo_api - INFO - ->ID:00d9f014-ff6c-4275-922d-662d9f2f1c99 - GET /todos/
+2026-04-19 16:47:09,846 - todo_api - INFO - <-ID:00d9f014-ff6c-4275-922d-662d9f2f1c99 - GET /todos/ - Status:200 - Time:3.13ms
+2026-04-19 16:47:09,848 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:47:09,852 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:47:09,854 - todo_api - INFO - ----->启动服务
+2026-04-19 16:47:09,855 - todo_api - INFO - ->ID:daa9c251-98a2-4e09-a2ea-f8cef45248a9 - POST /todos/
+2026-04-19 16:47:09,860 - todo_api - INFO - <-ID:daa9c251-98a2-4e09-a2ea-f8cef45248a9 - POST /todos/ - Status:201 - Time:5.10ms
+2026-04-19 16:47:09,861 - todo_api - INFO - ->ID:1ab4b6e6-0e41-427f-8374-4c52048f03ab - GET /todos/30
+2026-04-19 16:47:09,863 - todo_api - INFO - <-ID:1ab4b6e6-0e41-427f-8374-4c52048f03ab - GET /todos/30 - Status:200 - Time:2.27ms
+2026-04-19 16:47:09,864 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:47:09,868 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:47:09,870 - todo_api - INFO - ----->启动服务
+2026-04-19 16:47:09,870 - todo_api - INFO - ->ID:c8db2eab-435c-4507-ae96-a8d0d6bdc665 - POST /todos/
+2026-04-19 16:47:09,874 - todo_api - INFO - <-ID:c8db2eab-435c-4507-ae96-a8d0d6bdc665 - POST /todos/ - Status:201 - Time:3.96ms
+2026-04-19 16:47:09,875 - todo_api - INFO - ->ID:75ab2342-d045-4f17-a948-f134088cfe2a - GET /todos/
+2026-04-19 16:47:09,878 - todo_api - INFO - <-ID:75ab2342-d045-4f17-a948-f134088cfe2a - GET /todos/ - Status:200 - Time:2.53ms
+2026-04-19 16:47:09,879 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:47:09,883 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:47:09,884 - todo_api - INFO - ----->启动服务
+2026-04-19 16:47:09,885 - todo_api - INFO - ->ID:b59c69a2-ea31-404f-a03c-1c6ae7f410bd - POST /todos/
+2026-04-19 16:47:09,889 - todo_api - INFO - <-ID:b59c69a2-ea31-404f-a03c-1c6ae7f410bd - POST /todos/ - Status:201 - Time:4.30ms
+2026-04-19 16:47:09,890 - todo_api - INFO - ->ID:deed6472-8f3e-4a4a-a9b8-983afebe5fd3 - POST /todos/
+2026-04-19 16:47:09,894 - todo_api - INFO - <-ID:deed6472-8f3e-4a4a-a9b8-983afebe5fd3 - POST /todos/ - Status:201 - Time:3.78ms
+2026-04-19 16:47:09,895 - todo_api - INFO - ->ID:50ef84ee-0fb9-4e81-83ee-6a86e11d735f - GET /todos/
+2026-04-19 16:47:09,898 - todo_api - INFO - <-ID:50ef84ee-0fb9-4e81-83ee-6a86e11d735f - GET /todos/ - Status:200 - Time:2.48ms
+2026-04-19 16:47:09,899 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:47:09,903 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:47:09,907 - todo_api - INFO - ----->启动服务
+2026-04-19 16:47:09,909 - todo_api - INFO - ->ID:d6dd16fa-b096-45d5-bfea-aa1b3746b26e - POST /todos/
+2026-04-19 16:47:09,914 - todo_api - INFO - <-ID:d6dd16fa-b096-45d5-bfea-aa1b3746b26e - POST /todos/ - Status:201 - Time:5.18ms
+2026-04-19 16:47:09,915 - todo_api - INFO - ->ID:10ec0add-227f-45f3-b618-646b6a0519cc - PUT /todos/34
+2026-04-19 16:47:09,926 - todo_api - INFO - <-ID:10ec0add-227f-45f3-b618-646b6a0519cc - PUT /todos/34 - Status:200 - Time:10.53ms
+2026-04-19 16:47:09,927 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:47:09,933 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:47:09,936 - todo_api - INFO - ----->启动服务
+2026-04-19 16:47:09,937 - todo_api - INFO - ->ID:f10bbd45-274c-46aa-98f4-068b5427088c - POST /todos/
+2026-04-19 16:47:09,942 - todo_api - INFO - <-ID:f10bbd45-274c-46aa-98f4-068b5427088c - POST /todos/ - Status:201 - Time:4.88ms
+2026-04-19 16:47:09,943 - todo_api - INFO - ->ID:a6d64570-be81-455c-b97c-8a7a3cd66c4e - PUT /todos/35
+2026-04-19 16:47:09,954 - todo_api - INFO - <-ID:a6d64570-be81-455c-b97c-8a7a3cd66c4e - PUT /todos/35 - Status:200 - Time:10.45ms
+2026-04-19 16:47:09,955 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:47:09,960 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:47:09,962 - todo_api - INFO - ----->启动服务
+2026-04-19 16:47:09,963 - todo_api - INFO - ->ID:9e80bcf4-300b-4dc7-8f98-1f36538902a9 - POST /todos/
+2026-04-19 16:47:09,968 - todo_api - INFO - <-ID:9e80bcf4-300b-4dc7-8f98-1f36538902a9 - POST /todos/ - Status:201 - Time:4.86ms
+2026-04-19 16:47:09,969 - todo_api - INFO - ->ID:5fdc5369-37d0-4985-8667-8ed8d2e53113 - DELETE /todos/36
+2026-04-19 16:47:09,973 - todo_api - INFO - <-ID:5fdc5369-37d0-4985-8667-8ed8d2e53113 - DELETE /todos/36 - Status:200 - Time:4.33ms
+2026-04-19 16:47:09,975 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:47:09,981 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:47:09,983 - todo_api - INFO - ----->启动服务
+2026-04-19 16:47:09,984 - todo_api - INFO - ->ID:1c08c72a-cf03-4388-9352-ba74f2dceebe - POST /todos/
+2026-04-19 16:47:09,988 - todo_api - INFO - <-ID:1c08c72a-cf03-4388-9352-ba74f2dceebe - POST /todos/ - Status:201 - Time:3.84ms
+2026-04-19 16:47:10,056 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:47:10,061 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:47:10,064 - todo_api - INFO - ----->启动服务
+2026-04-19 16:47:10,064 - todo_api - INFO - ->ID:7be9c6e4-d703-4a63-959d-f035d34a763e - GET /todos/999
+2026-04-19 16:47:10,068 - todo_api - INFO - <-ID:7be9c6e4-d703-4a63-959d-f035d34a763e - GET /todos/999 - Status:404 - Time:3.49ms
+2026-04-19 16:47:10,069 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:47:10,072 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:47:10,074 - todo_api - INFO - ----->启动服务
+2026-04-19 16:47:10,075 - todo_api - INFO - ->ID:2806afce-8388-4eea-8003-66468693f8ed - PUT /todos/999
+2026-04-19 16:47:10,077 - todo_api - INFO - <-ID:2806afce-8388-4eea-8003-66468693f8ed - PUT /todos/999 - Status:404 - Time:2.03ms
+2026-04-19 16:47:10,077 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:47:10,080 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:47:10,082 - todo_api - INFO - ----->启动服务
+2026-04-19 16:47:10,083 - todo_api - INFO - ->ID:0fb85e3c-a06e-4087-b35a-f8be4e804f96 - DELETE /todos/999
+2026-04-19 16:47:10,085 - todo_api - INFO - <-ID:0fb85e3c-a06e-4087-b35a-f8be4e804f96 - DELETE /todos/999 - Status:404 - Time:1.85ms
+2026-04-19 16:47:10,086 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:48:42,715 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:48:42,750 - todo_api - INFO - ----->启动服务
+2026-04-19 16:48:42,752 - todo_api - INFO - ->ID:a5cee015-e642-43a7-9e3e-0fe8790b45a6 - POST /todos/
+2026-04-19 16:48:42,762 - todo_api - INFO - <-ID:a5cee015-e642-43a7-9e3e-0fe8790b45a6 - POST /todos/ - Status:201 - Time:9.60ms
+2026-04-19 16:48:42,763 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:48:42,768 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:48:42,770 - todo_api - INFO - ----->启动服务
+2026-04-19 16:48:42,771 - todo_api - INFO - ->ID:58d4b477-2f15-4bbd-ac6a-fbdfac77436c - GET /todos/
+2026-04-19 16:48:42,774 - todo_api - INFO - <-ID:58d4b477-2f15-4bbd-ac6a-fbdfac77436c - GET /todos/ - Status:200 - Time:3.48ms
+2026-04-19 16:48:42,775 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:48:42,782 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:48:42,783 - todo_api - INFO - ----->启动服务
+2026-04-19 16:48:42,784 - todo_api - INFO - ->ID:9a63a0a5-4da9-4bb5-821f-5abfa3d30df0 - POST /todos/
+2026-04-19 16:48:42,788 - todo_api - INFO - <-ID:9a63a0a5-4da9-4bb5-821f-5abfa3d30df0 - POST /todos/ - Status:201 - Time:4.33ms
+2026-04-19 16:48:42,789 - todo_api - INFO - ->ID:07748375-449f-44ce-a554-cd80b556663a - GET /todos/39
+2026-04-19 16:48:42,791 - todo_api - INFO - <-ID:07748375-449f-44ce-a554-cd80b556663a - GET /todos/39 - Status:200 - Time:1.78ms
+2026-04-19 16:48:42,791 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:48:42,796 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:48:42,798 - todo_api - INFO - ----->启动服务
+2026-04-19 16:48:42,799 - todo_api - INFO - ->ID:f0470de9-07e8-412b-b2dd-59398c924cf6 - POST /todos/
+2026-04-19 16:48:42,803 - todo_api - INFO - <-ID:f0470de9-07e8-412b-b2dd-59398c924cf6 - POST /todos/ - Status:201 - Time:4.26ms
+2026-04-19 16:48:42,804 - todo_api - INFO - ->ID:2243b1e2-328d-4cd1-90a8-9dee2fcbaef9 - GET /todos/
+2026-04-19 16:48:42,806 - todo_api - INFO - <-ID:2243b1e2-328d-4cd1-90a8-9dee2fcbaef9 - GET /todos/ - Status:200 - Time:2.44ms
+2026-04-19 16:48:42,807 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:48:42,811 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:48:42,812 - todo_api - INFO - ----->启动服务
+2026-04-19 16:48:42,813 - todo_api - INFO - ->ID:b44d1ca5-a0f5-44e4-a843-97cfaf2745db - POST /todos/
+2026-04-19 16:48:42,817 - todo_api - INFO - <-ID:b44d1ca5-a0f5-44e4-a843-97cfaf2745db - POST /todos/ - Status:201 - Time:4.08ms
+2026-04-19 16:48:42,818 - todo_api - INFO - ->ID:42fa5d34-0657-4621-bcce-029e24891516 - POST /todos/
+2026-04-19 16:48:42,821 - todo_api - INFO - <-ID:42fa5d34-0657-4621-bcce-029e24891516 - POST /todos/ - Status:201 - Time:3.41ms
+2026-04-19 16:48:42,822 - todo_api - INFO - ->ID:26babf75-2fac-42ac-ae0c-8cc1eec9710f - GET /todos/
+2026-04-19 16:48:42,825 - todo_api - INFO - <-ID:26babf75-2fac-42ac-ae0c-8cc1eec9710f - GET /todos/ - Status:200 - Time:2.63ms
+2026-04-19 16:48:42,826 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:48:42,830 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:48:42,831 - todo_api - INFO - ----->启动服务
+2026-04-19 16:48:42,832 - todo_api - INFO - ->ID:8554cfb7-8904-464b-a9fa-037c29aae6c8 - POST /todos/
+2026-04-19 16:48:42,838 - todo_api - INFO - <-ID:8554cfb7-8904-464b-a9fa-037c29aae6c8 - POST /todos/ - Status:201 - Time:6.51ms
+2026-04-19 16:48:42,839 - todo_api - INFO - ->ID:e9dbae25-1dda-4bfa-bd39-112e1cca06e5 - PUT /todos/43
+2026-04-19 16:48:42,844 - todo_api - INFO - <-ID:e9dbae25-1dda-4bfa-bd39-112e1cca06e5 - PUT /todos/43 - Status:200 - Time:4.99ms
+2026-04-19 16:48:42,845 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:48:42,849 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:48:42,850 - todo_api - INFO - ----->启动服务
+2026-04-19 16:48:42,851 - todo_api - INFO - ->ID:fd84a47f-278b-4bc7-8362-6774c8b4ddd7 - POST /todos/
+2026-04-19 16:48:42,856 - todo_api - INFO - <-ID:fd84a47f-278b-4bc7-8362-6774c8b4ddd7 - POST /todos/ - Status:201 - Time:5.27ms
+2026-04-19 16:48:42,858 - todo_api - INFO - ->ID:836252f1-567a-4a14-85cc-1a51d687ae09 - PUT /todos/44
+2026-04-19 16:48:42,863 - todo_api - INFO - <-ID:836252f1-567a-4a14-85cc-1a51d687ae09 - PUT /todos/44 - Status:200 - Time:5.75ms
+2026-04-19 16:48:42,864 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:48:42,869 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:48:42,871 - todo_api - INFO - ----->启动服务
+2026-04-19 16:48:42,871 - todo_api - INFO - ->ID:596ef934-3ad4-4a44-b56e-bb7db95b9095 - POST /todos/
+2026-04-19 16:48:42,875 - todo_api - INFO - <-ID:596ef934-3ad4-4a44-b56e-bb7db95b9095 - POST /todos/ - Status:201 - Time:3.41ms
+2026-04-19 16:48:42,876 - todo_api - INFO - ->ID:a23ab270-4f2b-4a5d-ac56-23f8ffaae6d2 - DELETE /todos/45
+2026-04-19 16:48:42,879 - todo_api - INFO - <-ID:a23ab270-4f2b-4a5d-ac56-23f8ffaae6d2 - DELETE /todos/45 - Status:200 - Time:3.21ms
+2026-04-19 16:48:42,880 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:48:42,884 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:48:42,886 - todo_api - INFO - ----->启动服务
+2026-04-19 16:48:42,887 - todo_api - INFO - ->ID:d387af8c-15c9-47e3-9b75-0f74cb7302d0 - POST /todos/
+2026-04-19 16:48:42,888 - todo_api - INFO - <-ID:d387af8c-15c9-47e3-9b75-0f74cb7302d0 - POST /todos/ - Status:422 - Time:0.97ms
+2026-04-19 16:48:42,889 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:48:42,893 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:48:42,894 - todo_api - INFO - ----->启动服务
+2026-04-19 16:48:42,896 - todo_api - INFO - ->ID:85d1b8b7-b20a-404f-967c-4a22ed21c0e5 - GET /todos/999
+2026-04-19 16:48:42,897 - todo_api - INFO - <-ID:85d1b8b7-b20a-404f-967c-4a22ed21c0e5 - GET /todos/999 - Status:404 - Time:1.67ms
+2026-04-19 16:48:42,898 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:48:42,901 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:48:42,903 - todo_api - INFO - ----->启动服务
+2026-04-19 16:48:42,903 - todo_api - INFO - ->ID:b9a01190-f8c5-4526-b809-00509208b670 - PUT /todos/999
+2026-04-19 16:48:42,905 - todo_api - INFO - <-ID:b9a01190-f8c5-4526-b809-00509208b670 - PUT /todos/999 - Status:404 - Time:1.70ms
+2026-04-19 16:48:42,906 - todo_api - INFO - ----->关闭服务
+2026-04-19 16:48:42,909 - todo_api - INFO - ----->初始化数据库
+2026-04-19 16:48:42,911 - todo_api - INFO - ----->启动服务
+2026-04-19 16:48:42,912 - todo_api - INFO - ->ID:4748f358-bd45-418f-8dab-19c34cd126ac - DELETE /todos/999
+2026-04-19 16:48:42,915 - todo_api - INFO - <-ID:4748f358-bd45-418f-8dab-19c34cd126ac - DELETE /todos/999 - Status:404 - Time:2.90ms
+2026-04-19 16:48:42,916 - todo_api - INFO - ----->关闭服务
