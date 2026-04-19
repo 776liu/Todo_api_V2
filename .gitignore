@@ -1,0 +1,10 @@
+.venv/
+venv/
+.idea/
+__pycache__/
+.pytest_cache/
+htmlcov/
+logs/*.log
+*.pyc
+*.db
+.DS_Store
